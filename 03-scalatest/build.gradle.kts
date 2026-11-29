@@ -1,7 +1,7 @@
 plugins {
     java
     scala
-    id("com.github.maiflai.scalatest") version "0.33"
+    id("com.github.maiflai.scalatest") version "0.35"
 }
 
 tasks.withType<ScalaCompile>().configureEach {
